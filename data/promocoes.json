@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T04:33:25-03:00",
+  "atualizadoEm": "2026-11-29T04:07:38-03:00",
   "itens": [
     {
       "nome": "Leite Trevizan Pasteorizado Tipo A Semidesnatado Sem Lactose 1l",
@@ -11,18 +11,6 @@
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/437564/7898962937075.jpg?v=639189348567270000",
       "condicao": "Leve 2: 1 sai com 60% de desconto (média de R$ 9,66 cada)",
-      "dica": ""
-    },
-    {
-      "nome": "Manteiga Président sem Sal 200g",
-      "item": "Manteiga",
-      "sku": "254861",
-      "preco": 9.24,
-      "precoDe": 13.2,
-      "desconto": 30,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/337703/7891097001345_10_1_1200_72_RGB.jpg?v=638062093530030000",
-      "condicao": "Leve 2: 1 sai com 60% de desconto (média de R$ 9,24 cada)",
       "dica": ""
     },
     {
@@ -47,42 +35,6 @@
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/427469/7896278102958.jpg?v=639080534358430000",
       "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 1,95 cada)",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Papel Higiênico Folha Dupla Neutro Neve Toque da Seda 30m Pacote 4 Unidades",
-      "item": "Papel higiênico",
-      "sku": "25148",
-      "preco": 7.35,
-      "precoDe": 9.8,
-      "desconto": 25,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/259400/477c67eed3771d1d86934dd853e0060d_papel-higienico-neve-toque-de-seda-4-rolos_lett_1.jpg?v=637133343419830000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Papel Higiênico Mili Folha Dupla Pacote com 16 Rolos",
-      "item": "Papel higiênico",
-      "sku": "178598",
-      "preco": 20.1,
-      "precoDe": 26.8,
-      "desconto": 25,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/355928/7896104995136.png?v=638195104460370000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Papel Higiênico Folha Dupla Neutro Neve Toque da Seda 30m Leve 16 Pague 15 Unidades",
-      "item": "Papel higiênico",
-      "sku": "162311",
-      "preco": 15.38,
-      "precoDe": 20.5,
-      "desconto": 25,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/395393/7891172432026_1.png?v=638654856831870000",
-      "condicao": "",
       "dica": "Não estraga: vale levar até 3."
     },
     {
