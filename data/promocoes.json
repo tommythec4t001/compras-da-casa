@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T04:07:38-03:00",
+  "atualizadoEm": "2026-11-30T04:56:21-03:00",
   "itens": [
     {
       "nome": "Leite Trevizan Pasteorizado Tipo A Semidesnatado Sem Lactose 1l",
@@ -96,6 +96,17 @@
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/397132/7896002360326_1.jpg?v=638666775064500000",
       "condicao": "",
       "dica": ""
+    },
+    {
+      "nome": "Óleo de soja",
+      "item": "Óleo de soja",
+      "preco": 7.6,
+      "precoDe": 8.94,
+      "desconto": 15,
+      "motivo": "abaixo_normal",
+      "sku": "132002",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/259384/7896018900035.jpg?v=637133322918830000",
+      "dica": "Não estraga: vale levar até 3. Preço comparado com a média dos últimos dias."
     },
     {
       "nome": "Arroz Folha Verde Branco Extra 5Kg",
