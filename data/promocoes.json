@@ -1,42 +1,6 @@
 {
-  "atualizadoEm": "2026-12-01T09:08:19-03:00",
+  "atualizadoEm": "2026-12-02T08:16:38-03:00",
   "itens": [
-    {
-      "nome": "Leite Trevizan Pasteorizado Tipo A Semidesnatado Sem Lactose 1l",
-      "item": "Leite zero lactose",
-      "sku": "266128",
-      "preco": 10.35,
-      "precoDe": 13.8,
-      "desconto": 25,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/437564/7898962937075.jpg?v=639189348567270000",
-      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 10,35 cada)",
-      "dica": ""
-    },
-    {
-      "nome": "Manteiga Extra com Sal Zero Lactose Président Gastronomique  200g",
-      "item": "Manteiga",
-      "sku": "312903",
-      "preco": 11.48,
-      "precoDe": 15.3,
-      "desconto": 25,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/428276/7891097106040.png?v=639088518247570000",
-      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 11,48 cada)",
-      "dica": ""
-    },
-    {
-      "nome": "Queijo Verde Campo Mussarela Lacfree 150g",
-      "item": "Muçarela",
-      "sku": "254802",
-      "preco": 11.55,
-      "precoDe": 15.4,
-      "desconto": 25,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/428347/7898205924909.png?v=639088586563600000",
-      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 11,55 cada)",
-      "dica": ""
-    },
     {
       "nome": "Esponja Scotch-Brite Limpeza Pesada 1un",
       "item": "Esponja",
@@ -53,12 +17,12 @@
       "nome": "Esponja Limpeza Extrema Scotch-Brite Antibac Leve 4 Pague 3 Unidades",
       "item": "Esponja",
       "sku": "259222",
-      "preco": 8.7,
-      "precoDe": 11.6,
+      "preco": 6.15,
+      "precoDe": 8.2,
       "desconto": 25,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/378162/7891040281336.jpg?v=638434288041630000",
-      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 8,70 cada)",
+      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 6,15 cada)",
       "dica": "Não estraga: vale levar até 3."
     },
     {
@@ -100,6 +64,20 @@
       "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896002302197",
       "condicao": "",
       "dica": ""
+    },
+    {
+      "nome": "Farinha De Trigo Arapongas 5Kg",
+      "item": "Farinha de trigo",
+      "sku": "lisboa:317004",
+      "loja": "Mercado Lisboa",
+      "link": "https://www.lisboasupermercado.com.br/farinha-de-trigo-arapongas-5kg-317004",
+      "preco": 18.9,
+      "precoDe": 19.9,
+      "desconto": 5,
+      "motivo": "lista",
+      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896232111019",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
     },
     {
       "nome": "Leite Frimesa Semidesnatado Zero Lactose 1L",
