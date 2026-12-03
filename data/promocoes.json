@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T08:16:38-03:00",
+  "atualizadoEm": "2026-12-03T10:48:35-03:00",
   "itens": [
     {
       "nome": "Esponja Scotch-Brite Limpeza Pesada 1un",
@@ -26,16 +26,27 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Pão de Forma Original Pullman Artesano Pacote 500g",
-      "item": "Pão de forma",
-      "sku": "225044",
-      "preco": 11.39,
-      "precoDe": 13.4,
-      "desconto": 15,
+      "nome": "Feijão Delizza Carioca 1Kg",
+      "item": "Feijão carioca",
+      "sku": "315902",
+      "preco": 6.96,
+      "precoDe": 8.7,
+      "desconto": 20,
       "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/386304/7896002302197_1.jpg?v=638519989770400000",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/435508/7896278102392.jpg?v=639172925133730000",
       "condicao": "",
-      "dica": ""
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Óleo de soja",
+      "item": "Óleo de soja",
+      "preco": 7.2,
+      "precoDe": 8.54,
+      "desconto": 16,
+      "motivo": "abaixo_normal",
+      "sku": "132002",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/259384/7896018900035.jpg?v=637133322918830000",
+      "dica": "Não estraga: vale levar até 3. Preço comparado com a média dos últimos dias."
     },
     {
       "nome": "Arroz Ales 5Kg",
