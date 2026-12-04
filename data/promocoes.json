@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T10:48:35-03:00",
+  "atualizadoEm": "2026-12-04T05:34:03-03:00",
   "itens": [
     {
       "nome": "Esponja Scotch-Brite Limpeza Pesada 1un",
@@ -38,15 +38,16 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Óleo de soja",
-      "item": "Óleo de soja",
-      "preco": 7.2,
-      "precoDe": 8.54,
-      "desconto": 16,
-      "motivo": "abaixo_normal",
-      "sku": "132002",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/259384/7896018900035.jpg?v=637133322918830000",
-      "dica": "Não estraga: vale levar até 3. Preço comparado com a média dos últimos dias."
+      "nome": "Pão de Forma Original Pullman Artesano Pacote 500g",
+      "item": "Pão de forma",
+      "sku": "225044",
+      "preco": 11.39,
+      "precoDe": 13.4,
+      "desconto": 15,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/386304/7896002302197_1.jpg?v=638519989770400000",
+      "condicao": "",
+      "dica": ""
     },
     {
       "nome": "Arroz Ales 5Kg",
@@ -73,6 +74,18 @@
       "desconto": 7,
       "motivo": "lista",
       "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896002302197",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Manteiga e Margarina com Sal Extra Cremosa Leco Pote 200g",
+      "item": "Manteiga",
+      "sku": "8625",
+      "preco": 13.02,
+      "precoDe": 13.7,
+      "desconto": 5,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/382051/7892999862201.jpg?v=638487780963500000",
       "condicao": "",
       "dica": ""
     },
