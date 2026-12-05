@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T05:34:03-03:00",
+  "atualizadoEm": "2026-12-05T04:27:47-03:00",
   "itens": [
     {
       "nome": "Esponja Scotch-Brite Limpeza Pesada 1un",
@@ -81,8 +81,8 @@
       "nome": "Manteiga e Margarina com Sal Extra Cremosa Leco Pote 200g",
       "item": "Manteiga",
       "sku": "8625",
-      "preco": 13.02,
-      "precoDe": 13.7,
+      "preco": 13.3,
+      "precoDe": 14,
       "desconto": 5,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/382051/7892999862201.jpg?v=638487780963500000",
@@ -102,18 +102,6 @@
       "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896232111019",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Leite Frimesa Semidesnatado Zero Lactose 1L",
-      "item": "Leite zero lactose",
-      "sku": "91803",
-      "preco": 8.2,
-      "precoDe": null,
-      "desconto": null,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/420099/7896275960926.jpg?v=638972700213900000",
-      "condicao": "Promoção na compra de 5 ou mais",
-      "dica": ""
     }
   ]
 }
