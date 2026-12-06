@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T04:27:47-03:00",
+  "atualizadoEm": "2026-12-06T04:14:36-03:00",
   "itens": [
     {
       "nome": "Esponja Scotch-Brite Limpeza Pesada 1un",
@@ -64,20 +64,6 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Pão De Forma Original Artesano Pullman 500G",
-      "item": "Pão de forma",
-      "sku": "lisboa:462110",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/pao-de-forma-original-artesano-pullman-500g-462110",
-      "preco": 12.9,
-      "precoDe": 13.9,
-      "desconto": 7,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896002302197",
-      "condicao": "",
-      "dica": ""
-    },
-    {
       "nome": "Manteiga e Margarina com Sal Extra Cremosa Leco Pote 200g",
       "item": "Manteiga",
       "sku": "8625",
@@ -102,6 +88,18 @@
       "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896232111019",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Leite Frimesa Semidesnatado Zero Lactose 1L",
+      "item": "Leite zero lactose",
+      "sku": "91803",
+      "preco": 8.2,
+      "precoDe": null,
+      "desconto": null,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/420099/7896275960926.jpg?v=638972700213900000",
+      "condicao": "Promoção na compra de 5 ou mais",
+      "dica": ""
     }
   ]
 }
