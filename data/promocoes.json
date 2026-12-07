@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T04:14:36-03:00",
+  "atualizadoEm": "2026-12-07T04:49:48-03:00",
   "itens": [
     {
       "nome": "Esponja Scotch-Brite Limpeza Pesada 1un",
@@ -23,18 +23,6 @@
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/378162/7891040281336.jpg?v=638434288041630000",
       "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 6,15 cada)",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Feijão Delizza Carioca 1Kg",
-      "item": "Feijão carioca",
-      "sku": "315902",
-      "preco": 6.96,
-      "precoDe": 8.7,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/435508/7896278102392.jpg?v=639172925133730000",
-      "condicao": "",
       "dica": "Não estraga: vale levar até 3."
     },
     {
@@ -62,18 +50,6 @@
       "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896954200060",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Manteiga e Margarina com Sal Extra Cremosa Leco Pote 200g",
-      "item": "Manteiga",
-      "sku": "8625",
-      "preco": 13.3,
-      "precoDe": 14,
-      "desconto": 5,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/382051/7892999862201.jpg?v=638487780963500000",
-      "condicao": "",
-      "dica": ""
     },
     {
       "nome": "Farinha De Trigo Arapongas 5Kg",
