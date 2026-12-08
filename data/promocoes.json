@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T04:49:48-03:00",
+  "atualizadoEm": "2026-12-08T07:47:42-03:00",
   "itens": [
     {
       "nome": "Esponja Scotch-Brite Limpeza Pesada 1un",
@@ -23,6 +23,18 @@
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/378162/7891040281336.jpg?v=638434288041630000",
       "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 6,15 cada)",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Sal Marinho Fino Integral BR Spices Salt Selection 1kg",
+      "item": "Sal marinho",
+      "sku": "306890",
+      "preco": 9.44,
+      "precoDe": 11.8,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/396198/7898635644798_1.png?v=638660886837070000",
+      "condicao": "",
       "dica": "Não estraga: vale levar até 3."
     },
     {
@@ -69,7 +81,7 @@
       "nome": "Leite Frimesa Semidesnatado Zero Lactose 1L",
       "item": "Leite zero lactose",
       "sku": "91803",
-      "preco": 8.2,
+      "preco": 7,
       "precoDe": null,
       "desconto": null,
       "motivo": "lista",
