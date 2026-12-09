@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T07:47:42-03:00",
+  "atualizadoEm": "2026-12-09T03:39:48-03:00",
   "itens": [
     {
       "nome": "Esponja Scotch-Brite Limpeza Pesada 1un",
@@ -26,18 +26,6 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Sal Marinho Fino Integral BR Spices Salt Selection 1kg",
-      "item": "Sal marinho",
-      "sku": "306890",
-      "preco": 9.44,
-      "precoDe": 11.8,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/396198/7898635644798_1.png?v=638660886837070000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
       "nome": "Pão de Forma Original Pullman Artesano Pacote 500g",
       "item": "Pão de forma",
       "sku": "225044",
@@ -60,20 +48,6 @@
       "desconto": 9,
       "motivo": "lista",
       "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896954200060",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Farinha De Trigo Arapongas 5Kg",
-      "item": "Farinha de trigo",
-      "sku": "lisboa:317004",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/farinha-de-trigo-arapongas-5kg-317004",
-      "preco": 18.9,
-      "precoDe": 19.9,
-      "desconto": 5,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896232111019",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
     },
