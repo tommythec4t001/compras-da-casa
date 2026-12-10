@@ -1,18 +1,6 @@
 {
-  "atualizadoEm": "2026-12-09T03:39:48-03:00",
+  "atualizadoEm": "2026-12-10T11:16:52-03:00",
   "itens": [
-    {
-      "nome": "Esponja Scotch-Brite Limpeza Pesada 1un",
-      "item": "Esponja",
-      "sku": "4661",
-      "preco": 4.65,
-      "precoDe": 6.2,
-      "desconto": 25,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/365904/7891040001316.jpg?v=638290251963970000",
-      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 4,65 cada)",
-      "dica": "Não estraga: vale levar até 3."
-    },
     {
       "nome": "Esponja Limpeza Extrema Scotch-Brite Antibac Leve 4 Pague 3 Unidades",
       "item": "Esponja",
@@ -23,6 +11,102 @@
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/378162/7891040281336.jpg?v=638434288041630000",
       "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 6,15 cada)",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Feijão Delizza Carioca 1Kg",
+      "item": "Feijão carioca",
+      "sku": "315902",
+      "preco": 6.96,
+      "precoDe": 8.7,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/435508/7896278102392.jpg?v=639172925133730000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Sal Marinho Fino Integral BR Spices Salt Selection 1kg",
+      "item": "Sal marinho",
+      "sku": "306890",
+      "preco": 9.44,
+      "precoDe": 11.8,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/396198/7898635644798_1.png?v=638660886837070000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Queijo Mussarela Président Fatiado 300g",
+      "item": "Muçarela",
+      "sku": "273914",
+      "preco": 15.6,
+      "precoDe": 19.5,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/300679/7891097103841.jpg?v=637723209482970000",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Queijo Mussarela Président Fatiado 150g",
+      "item": "Muçarela",
+      "sku": "211541",
+      "preco": 7.44,
+      "precoDe": 9.3,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/317852/7898955617526_.jpg?v=637913476632070000",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Queijo Mussarela Muffato Foods Batavo Fatiado 150g",
+      "item": "Muçarela",
+      "sku": "280476",
+      "preco": 7.84,
+      "precoDe": 9.8,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/377053/7896278183346_1.jpg?v=638417144490300000",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Macarrão Renata com Ovos Parafuso 500g",
+      "item": "Macarrão com ovos",
+      "sku": "2997",
+      "preco": 3.91,
+      "precoDe": 4.6,
+      "desconto": 15,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/270130/7896022200206.jpg?v=637265764734930000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Macarrão Renata com Ovos Pena 500g",
+      "item": "Macarrão com ovos",
+      "sku": "3000",
+      "preco": 3.91,
+      "precoDe": 4.6,
+      "desconto": 15,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/270131/7896022200213.jpg?v=637265765341130000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Macarrão Renata com Ovos Espaguete nº8 500g",
+      "item": "Macarrão com ovos",
+      "sku": "3015",
+      "preco": 3.91,
+      "precoDe": 4.6,
+      "desconto": 15,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/270139/7896022200282.jpg?v=637265770195500000",
+      "condicao": "",
       "dica": "Não estraga: vale levar até 3."
     },
     {
@@ -38,16 +122,16 @@
       "dica": ""
     },
     {
-      "nome": "Arroz Ales 5Kg",
+      "nome": "Arroz Frias Branco Extra 5Kg",
       "item": "Arroz",
-      "sku": "lisboa:120405",
+      "sku": "lisboa:120421",
       "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/arroz-ales-5kg-120405",
-      "preco": 19.98,
-      "precoDe": 21.9,
-      "desconto": 9,
+      "link": "https://www.lisboasupermercado.com.br/arroz-frias-branco-extra-5kg-120421",
+      "preco": 23.9,
+      "precoDe": 26.9,
+      "desconto": 11,
       "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896954200060",
+      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7897778900013",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
     },
