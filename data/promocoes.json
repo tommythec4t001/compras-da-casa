@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T11:16:52-03:00",
+  "atualizadoEm": "2026-12-11T00:19:42-03:00",
   "itens": [
     {
       "nome": "Esponja Limpeza Extrema Scotch-Brite Antibac Leve 4 Pague 3 Unidades",
@@ -38,18 +38,6 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Queijo Mussarela Président Fatiado 300g",
-      "item": "Muçarela",
-      "sku": "273914",
-      "preco": 15.6,
-      "precoDe": 19.5,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/300679/7891097103841.jpg?v=637723209482970000",
-      "condicao": "",
-      "dica": ""
-    },
-    {
       "nome": "Queijo Mussarela Président Fatiado 150g",
       "item": "Muçarela",
       "sku": "211541",
@@ -58,6 +46,18 @@
       "desconto": 20,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/317852/7898955617526_.jpg?v=637913476632070000",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Queijo Mussarela Président Fatiado 300g",
+      "item": "Muçarela",
+      "sku": "273914",
+      "preco": 15.6,
+      "precoDe": 19.5,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/300679/7891097103841.jpg?v=637723209482970000",
       "condicao": "",
       "dica": ""
     },
@@ -72,42 +72,6 @@
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/377053/7896278183346_1.jpg?v=638417144490300000",
       "condicao": "",
       "dica": ""
-    },
-    {
-      "nome": "Macarrão Renata com Ovos Parafuso 500g",
-      "item": "Macarrão com ovos",
-      "sku": "2997",
-      "preco": 3.91,
-      "precoDe": 4.6,
-      "desconto": 15,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/270130/7896022200206.jpg?v=637265764734930000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Macarrão Renata com Ovos Pena 500g",
-      "item": "Macarrão com ovos",
-      "sku": "3000",
-      "preco": 3.91,
-      "precoDe": 4.6,
-      "desconto": 15,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/270131/7896022200213.jpg?v=637265765341130000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Macarrão Renata com Ovos Espaguete nº8 500g",
-      "item": "Macarrão com ovos",
-      "sku": "3015",
-      "preco": 3.91,
-      "precoDe": 4.6,
-      "desconto": 15,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/270139/7896022200282.jpg?v=637265770195500000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
     },
     {
       "nome": "Pão de Forma Original Pullman Artesano Pacote 500g",
@@ -134,6 +98,18 @@
       "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7897778900013",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Manteiga e Margarina com Sal Extra Cremosa Leco Pote 200g",
+      "item": "Manteiga",
+      "sku": "8625",
+      "preco": 13.3,
+      "precoDe": 14,
+      "desconto": 5,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/382051/7892999862201.jpg?v=638487780963500000",
+      "condicao": "",
+      "dica": ""
     },
     {
       "nome": "Leite Frimesa Semidesnatado Zero Lactose 1L",
