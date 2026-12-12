@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T00:19:42-03:00",
+  "atualizadoEm": "2026-12-12T00:15:03-03:00",
   "itens": [
     {
       "nome": "Esponja Limpeza Extrema Scotch-Brite Antibac Leve 4 Pague 3 Unidades",
@@ -38,18 +38,6 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Queijo Mussarela Président Fatiado 150g",
-      "item": "Muçarela",
-      "sku": "211541",
-      "preco": 7.44,
-      "precoDe": 9.3,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/317852/7898955617526_.jpg?v=637913476632070000",
-      "condicao": "",
-      "dica": ""
-    },
-    {
       "nome": "Queijo Mussarela Président Fatiado 300g",
       "item": "Muçarela",
       "sku": "273914",
@@ -58,6 +46,18 @@
       "desconto": 20,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/300679/7891097103841.jpg?v=637723209482970000",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Queijo Mussarela Président Fatiado 150g",
+      "item": "Muçarela",
+      "sku": "211541",
+      "preco": 7.44,
+      "precoDe": 9.3,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/317852/7898955617526_.jpg?v=637913476632070000",
       "condicao": "",
       "dica": ""
     },
