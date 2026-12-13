@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T00:15:03-03:00",
+  "atualizadoEm": "2026-12-13T10:10:41-03:00",
   "itens": [
     {
       "nome": "Esponja Limpeza Extrema Scotch-Brite Antibac Leve 4 Pague 3 Unidades",
@@ -38,6 +38,18 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
+      "nome": "Queijo Mussarela Président Fatiado 150g",
+      "item": "Muçarela",
+      "sku": "211541",
+      "preco": 6.56,
+      "precoDe": 8.2,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/317852/7898955617526_.jpg?v=637913476632070000",
+      "condicao": "",
+      "dica": ""
+    },
+    {
       "nome": "Queijo Mussarela Président Fatiado 300g",
       "item": "Muçarela",
       "sku": "273914",
@@ -50,26 +62,14 @@
       "dica": ""
     },
     {
-      "nome": "Queijo Mussarela Président Fatiado 150g",
+      "nome": "Queijo Mussarela Muffato Foods Kollac Fatiado 500g",
       "item": "Muçarela",
-      "sku": "211541",
-      "preco": 7.44,
-      "precoDe": 9.3,
+      "sku": "269634",
+      "preco": 23.84,
+      "precoDe": 29.8,
       "desconto": 20,
       "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/317852/7898955617526_.jpg?v=637913476632070000",
-      "condicao": "",
-      "dica": ""
-    },
-    {
-      "nome": "Queijo Mussarela Muffato Foods Batavo Fatiado 150g",
-      "item": "Muçarela",
-      "sku": "280476",
-      "preco": 7.84,
-      "precoDe": 9.8,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/377053/7896278183346_1.jpg?v=638417144490300000",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/441487/100092281.jpg?v=639270593641800000",
       "condicao": "",
       "dica": ""
     },
@@ -86,18 +86,15 @@
       "dica": ""
     },
     {
-      "nome": "Arroz Frias Branco Extra 5Kg",
-      "item": "Arroz",
-      "sku": "lisboa:120421",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/arroz-frias-branco-extra-5kg-120421",
-      "preco": 23.9,
-      "precoDe": 26.9,
-      "desconto": 11,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7897778900013",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
+      "nome": "Muçarela",
+      "item": "Muçarela",
+      "preco": 7.84,
+      "precoDe": 9.23,
+      "desconto": 15,
+      "motivo": "abaixo_normal",
+      "sku": "274350",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/441498/1000100467.jpg?v=639270599998770000",
+      "dica": "Preço comparado com a média dos últimos dias."
     },
     {
       "nome": "Manteiga e Margarina com Sal Extra Cremosa Leco Pote 200g",
