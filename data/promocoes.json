@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T10:50:58-03:00",
+  "atualizadoEm": "2026-12-15T04:34:05-03:00",
   "itens": [
     {
       "nome": "Esponja Limpeza Extrema Scotch-Brite Antibac Leve 4 Pague 3 Unidades",
@@ -70,20 +70,6 @@
       "desconto": 15,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/386304/7896002302197_1.jpg?v=638519989770400000",
-      "condicao": "",
-      "dica": ""
-    },
-    {
-      "nome": "Pão De Forma Roma Tradicional 400G",
-      "item": "Pão de forma",
-      "sku": "lisboa:361410",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/pao-de-forma-roma-tradicional-400g-361410",
-      "preco": 5.99,
-      "precoDe": 6.99,
-      "desconto": 14,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7898329790206",
       "condicao": "",
       "dica": ""
     },
