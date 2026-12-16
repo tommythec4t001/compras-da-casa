@@ -618,9 +618,16 @@
       "frequenciaDias": 60,
       "busca": "bicarbonato de sodio",
       "precisaTer": [
-        "bicarbonato"
+        "bicarbonato de sodio"
       ],
-      "naoPodeTer": [],
+      "naoPodeTer": [
+        "tira manchas",
+        "sabao",
+        "barra",
+        "creme dental",
+        "desodorante",
+        "limpador"
+      ],
       "marcas": [],
       "preferidas": [],
       "estocavel": true,
