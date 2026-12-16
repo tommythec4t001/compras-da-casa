@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T12:40:15-03:00",
+  "atualizadoEm": "2026-12-16T12:46:19-03:00",
   "itens": [
     {
       "nome": "Esponja Limpeza Extrema Scotch-Brite Antibac Leve 4 Pague 3 Unidades",
@@ -144,20 +144,6 @@
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/397806/7891000104101-AchocolatadoemPoNESQUIKmorango380g-1.jpg?v=638670961961500000",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Peito De Frango Kg",
-      "item": "Peito de frango",
-      "sku": "lisboa:130389",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/peito-de-frango-kg-130389",
-      "preco": 12.9,
-      "precoDe": 14.9,
-      "desconto": 13,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=0000000000918",
-      "condicao": "",
-      "dica": ""
     },
     {
       "nome": "Pão De Forma Original Artesano Pullman 500G",
