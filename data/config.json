@@ -495,6 +495,7 @@
       "frequenciaDias": 7,
       "busca": "file de peito de frango",
       "precisaTer": [
+        "file",
         "peito"
       ],
       "naoPodeTer": [
@@ -507,7 +508,9 @@
         "empanado",
         "temperado",
         "peru",
-        "pe de frango"
+        "pe de frango",
+        "sassami",
+        "coxa"
       ],
       "marcas": [],
       "preferidas": [],
