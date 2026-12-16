@@ -350,7 +350,8 @@ for (const f of faltando) {
   const candL = (listaL || []).filter((o) => o.nome && o.preco > 0 && o.estoque > 0 && combina(o.nome, item))
     .map((o) => {
       // No Lisboa, produto por peso vem como "Kg (~ 0.800 kg por un.)" com preço por kg
-      const m = normalizar(o.nome).match(/(\d+(?:[.,]\d+)?)kg por un/);
+      // Produto a granel: o nome termina em "Kg" e o preço é por kg (o pedido sai em kg)
+      const m = normalizar(o.nome).match(/(\d+(?:[.,]\d+)?)kg por un/) || (/\bkg\s*$/i.test(o.nome) ? [null, "1"] : null);
       if (m) {
         const kg = parseFloat(m[1].replace(",", "."));
         return unidade === "kg" ? { ...o, sku: "lisboa:" + o.id, cont: kg, preco: arred(o.preco * kg), precoDe: arred(o.precoDe * kg), porPeso: true } : { ...o, cont: 0 };

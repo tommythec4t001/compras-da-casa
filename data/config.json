@@ -404,7 +404,8 @@
         "creme",
         "flocos",
         "desidratada",
-        "tempero"
+        "tempero",
+        "bolo"
       ],
       "marcas": [],
       "preferidas": [],
@@ -426,7 +427,10 @@
       "naoPodeTer": [
         "iogurte",
         "bolinho",
-        "snack"
+        "snack",
+        "ralada",
+        "bolo",
+        "mix"
       ],
       "marcas": [],
       "preferidas": [],
@@ -450,7 +454,10 @@
         "palha",
         "frita",
         "queijo",
-        "chips"
+        "chips",
+        "yacon",
+        "palito",
+        "mcain"
       ],
       "marcas": [],
       "preferidas": [],
