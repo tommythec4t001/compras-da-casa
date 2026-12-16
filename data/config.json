@@ -385,6 +385,361 @@
         "25148"
       ],
       "loja": "Super Muffato"
+    },
+    {
+      "nome": "Cebola",
+      "quantidade": "1 kg, a cada 2 semanas",
+      "alvo": 1,
+      "unidade": "kg",
+      "frequenciaDias": 14,
+      "busca": "cebola kg",
+      "precisaTer": [
+        "cebola",
+        "kg"
+      ],
+      "naoPodeTer": [
+        "roxa",
+        "conserva",
+        "queijo",
+        "creme",
+        "flocos",
+        "desidratada",
+        "tempero"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": false,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Cenoura",
+      "quantidade": "1 kg, a cada 2 semanas",
+      "alvo": 1,
+      "unidade": "kg",
+      "frequenciaDias": 14,
+      "busca": "cenoura kg",
+      "precisaTer": [
+        "cenoura",
+        "kg"
+      ],
+      "naoPodeTer": [
+        "iogurte",
+        "bolinho",
+        "snack"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": false,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Batata",
+      "quantidade": "2 kg, a cada 2 semanas",
+      "alvo": 2,
+      "unidade": "kg",
+      "frequenciaDias": 14,
+      "busca": "batata kg",
+      "precisaTer": [
+        "batata",
+        "kg"
+      ],
+      "naoPodeTer": [
+        "doce",
+        "palha",
+        "frita",
+        "queijo",
+        "chips"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": false,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Cheiro verde",
+      "quantidade": "1 maço, semanal",
+      "alvo": 1,
+      "unidade": "un",
+      "frequenciaDias": 7,
+      "busca": "cheiro verde",
+      "precisaTer": [
+        "cheiro verde"
+      ],
+      "naoPodeTer": [
+        "linguica",
+        "kinino",
+        "desidratado",
+        "tempero"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": false,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Peito de frango",
+      "quantidade": "1 kg de filé, semanal",
+      "alvo": 1,
+      "unidade": "kg",
+      "frequenciaDias": 7,
+      "busca": "file de peito de frango",
+      "precisaTer": [
+        "peito"
+      ],
+      "naoPodeTer": [
+        "defumado",
+        "c/ osso",
+        "com osso",
+        "fatiado",
+        "cozido",
+        "desfiado",
+        "empanado",
+        "temperado",
+        "peru",
+        "pe de frango"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": false,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Arroz arbóreo",
+      "quantidade": "1 pacote de 500 g, mensal",
+      "alvo": 0.5,
+      "unidade": "kg",
+      "frequenciaDias": 30,
+      "busca": "arroz arborio",
+      "precisaTer": [
+        "arroz",
+        "arbor"
+      ],
+      "naoPodeTer": [],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Macarrão parafuso",
+      "quantidade": "2 pacotes de 500 g, mensal",
+      "alvo": 1,
+      "unidade": "kg",
+      "frequenciaDias": 30,
+      "busca": "macarrao parafuso",
+      "precisaTer": [
+        "macarrao",
+        "parafuso"
+      ],
+      "naoPodeTer": [
+        "arroz",
+        "integral",
+        "sem gluten"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Macarrão penne",
+      "quantidade": "2 pacotes de 500 g, mensal",
+      "alvo": 1,
+      "unidade": "kg",
+      "frequenciaDias": 30,
+      "busca": "macarrao penne",
+      "precisaTer": [
+        "macarrao",
+        "penne"
+      ],
+      "naoPodeTer": [
+        "arroz",
+        "milho",
+        "integral",
+        "sem gluten"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Achocolatado",
+      "quantidade": "1 pacote de cerca de 700 g, mensal",
+      "alvo": 0.7,
+      "unidade": "kg",
+      "frequenciaDias": 30,
+      "busca": "achocolatado em po",
+      "precisaTer": [
+        "achocolatado",
+        "po"
+      ],
+      "naoPodeTer": [
+        "zero",
+        "diet",
+        "light"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Batata palha",
+      "quantidade": "1 pacote de cerca de 100 g, mensal",
+      "alvo": 0.1,
+      "unidade": "kg",
+      "frequenciaDias": 30,
+      "busca": "batata palha",
+      "precisaTer": [
+        "batata palha"
+      ],
+      "naoPodeTer": [],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Bicarbonato de sódio",
+      "quantidade": "cerca de 100 g, a cada 2 meses",
+      "alvo": 0.1,
+      "unidade": "kg",
+      "frequenciaDias": 60,
+      "busca": "bicarbonato de sodio",
+      "precisaTer": [
+        "bicarbonato"
+      ],
+      "naoPodeTer": [],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Guardanapo de papel",
+      "quantidade": "1 pacote com 50, mensal",
+      "alvo": 50,
+      "unidade": "un",
+      "frequenciaDias": 30,
+      "busca": "guardanapo de papel",
+      "precisaTer": [
+        "guardanapo"
+      ],
+      "naoPodeTer": [
+        "bistro"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Álcool",
+      "quantidade": "1 litro (líquido), mensal",
+      "alvo": 1,
+      "unidade": "l",
+      "frequenciaDias": 30,
+      "busca": "alcool liquido",
+      "precisaTer": [
+        "alcool",
+        "1l"
+      ],
+      "naoPodeTer": [
+        "gel",
+        "panos",
+        "umedecid"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Lustra-móveis",
+      "quantidade": "1 frasco de 200 ml, a cada 2 meses",
+      "alvo": 0.2,
+      "unidade": "l",
+      "frequenciaDias": 60,
+      "busca": "lustra moveis",
+      "precisaTer": [
+        "moveis"
+      ],
+      "naoPodeTer": [],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Desinfetante",
+      "quantidade": "2 litros, a cada 2 semanas",
+      "alvo": 2,
+      "unidade": "l",
+      "frequenciaDias": 15,
+      "busca": "desinfetante 2l",
+      "precisaTer": [
+        "desinfetante"
+      ],
+      "naoPodeTer": [
+        "cif",
+        "limo",
+        "espuma",
+        "sanitario"
+      ],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Pastilha sanitária",
+      "quantidade": "3 pastilhas, mensal",
+      "alvo": 3,
+      "unidade": "un",
+      "frequenciaDias": 30,
+      "busca": "pastilha sanitaria",
+      "precisaTer": [
+        "pastilha"
+      ],
+      "naoPodeTer": [],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
+    },
+    {
+      "nome": "Saponáceo",
+      "quantidade": "1 frasco, mensal",
+      "alvo": 1,
+      "unidade": "un",
+      "frequenciaDias": 30,
+      "busca": "saponaceo",
+      "precisaTer": [
+        "saponaceo"
+      ],
+      "naoPodeTer": [],
+      "marcas": [],
+      "preferidas": [],
+      "estocavel": true,
+      "skus": [],
+      "loja": "Super Muffato"
     }
   ],
   "avisos": {

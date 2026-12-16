@@ -285,7 +285,7 @@ button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
       : st === "aguardando" ? '<span class="pill wait">Pronta para pagar</span>'
       : '<span class="pill prev">Juntando itens</span>';
     var itens = (c.itens || []).map(function (i) {
-      return '<li' + (i.sku ? ' class="clicavel" data-sku="' + esc(i.sku) + '" title="Ver o preço nos últimos dias"' : '') + '><div>' + esc(i.nome) + (i.qtd && i.qtd !== 1 ? ' <span class="qty">× ' + esc(i.qtd) + '</span>' : '') +
+      return '<li' + (i.sku ? ' class="clicavel" data-sku="' + esc(i.sku) + '" title="Ver o preço nos últimos dias"' : '') + '><div>' + esc(i.nome) + (i.qtd && i.qtd !== 1 && !i.porPeso ? ' <span class="qty">× ' + esc(i.qtd) + '</span>' : '') +
         (i.promo ? ' <span class="hot">🔥 promoção</span>' : '') + '</div><div class="price">' + brl(i.subtotal) + '</div></li>';
     }).join("");
     var lista = function (titulo, arr) { return (arr || []).length ? '<div><h2>' + titulo + '</h2><ul class="notes">' + arr.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + '</ul></div>' : ""; };

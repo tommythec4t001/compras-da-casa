@@ -80,6 +80,7 @@ function oferta(produto) {
   return {
     sku: item?.itemId, nome: produto.productName?.trim(), preco: o.Price, precoDe: o.ListPrice,
     disponivel: o.AvailableQuantity > 0 && o.Price > 0, imagem: item?.images?.[0]?.imageUrl || "", leve: lerLeve(o),
+    medida: item?.measurementUnit || "un", mult: Number(item?.unitMultiplier) || 1,
   };
 }
 
@@ -340,11 +341,22 @@ for (const f of faltando) {
   const unidade = item.unidade || "un";
   const candidatos = (lista || []).map(oferta)
     .filter((o) => o.disponivel && o.nome && combina(o.nome, item))
-    .map((o) => ({ ...o, cont: conteudo(o.nome, unidade) }))
+    // Produto vendido por peso: o preço é por kg e cada unidade do carrinho vale "mult" kg
+    .map((o) => (o.medida === "kg" && unidade === "kg"
+      ? { ...o, cont: o.mult, preco: arred(o.preco * o.mult), precoDe: arred(o.precoDe * o.mult), porPeso: true }
+      : { ...o, cont: o.medida === "kg" ? 0 : conteudo(o.nome, unidade) }))
     .filter((o) => o.cont > 0);
   const listaL = await buscarLisboa(String(item.nome).replace(/\(.*?\)/g, "").trim());
   const candL = (listaL || []).filter((o) => o.nome && o.preco > 0 && o.estoque > 0 && combina(o.nome, item))
-    .map((o) => ({ ...o, sku: "lisboa:" + o.id, cont: conteudo(o.nome, unidade) })).filter((o) => o.cont > 0);
+    .map((o) => {
+      // No Lisboa, produto por peso vem como "Kg (~ 0.800 kg por un.)" com preço por kg
+      const m = normalizar(o.nome).match(/(\d+(?:[.,]\d+)?)kg por un/);
+      if (m) {
+        const kg = parseFloat(m[1].replace(",", "."));
+        return unidade === "kg" ? { ...o, sku: "lisboa:" + o.id, cont: kg, preco: arred(o.preco * kg), precoDe: arred(o.precoDe * kg), porPeso: true } : { ...o, cont: 0 };
+      }
+      return { ...o, sku: "lisboa:" + o.id, cont: conteudo(o.nome, unidade) };
+    }).filter((o) => o.cont > 0);
   decisoes.push({ item, unidade, escM: escolher(item, candidatos), escL: candL.length ? escolher(item, candL) : null });
 }
 
@@ -366,7 +378,7 @@ for (const d of decisoes) {
   const { item, unidade } = d;
   if (usarLisboa && d.economiaLisboa >= 0.5 && d.escL) {
     const lis = (outras["Mercado Lisboa"] ||= []);
-    for (const { c, q } of d.escL.partes) lis.push({ item: item.nome, produto: c.nome, qtd: q, subtotal: arred(q * c.preco), link: c.link });
+    for (const { c, q } of d.escL.partes) lis.push({ item: item.nome, produto: c.porPeso ? `${c.nome.replace(/\s*\(.*\)\s*$/, "")} (cerca de ${fmt(q * c.cont)} kg)` : c.nome, qtd: c.porPeso ? 1 : q, subtotal: arred(q * c.preco), link: c.link });
     trocas.push(`${item.nome}: ${isFinite(d.economiaLisboa) ? reais(d.economiaLisboa) + " mais barato" : "só encontrei"} no Mercado Lisboa.`);
     continue;
   }
@@ -376,7 +388,8 @@ for (const d of decisoes) {
     const sub = arred(custo(c, q));
     const promo = c.precoDe > c.preco || !!(c.leve && q >= c.leve.n);
     economia += Math.max(0, (c.precoDe > c.preco ? (c.precoDe - c.preco) * q : 0) + (q * c.preco - custo(c, q)));
-    itensCompra.push({ item: item.nome, nome: c.nome, sku: c.sku, qtd: q, preco: c.preco, subtotal: sub, promo, imagem: c.imagem });
+    const nomeMostrado = c.porPeso ? `${c.nome.replace(/\s*kg\s*$/i, "")} (cerca de ${fmt(q * c.cont)} kg)` : c.nome;
+    itensCompra.push({ item: item.nome, nome: nomeMostrado, sku: c.sku, qtd: q, porPeso: !!c.porPeso, preco: c.preco, subtotal: sub, promo, imagem: c.imagem });
   }
   const un = nomeUn(unidade);
   if (escolha.partes.length > 1) trocas.push(`${item.nome}: juntei ${escolha.partes.map((p) => p.q + "× " + p.c.nome).join(" + ")} para chegar perto de ${fmt(item.alvo)} ${un}.`);
