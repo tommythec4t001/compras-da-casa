@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T01:44:02-03:00",
+  "atualizadoEm": "2026-12-16T12:40:15-03:00",
   "itens": [
     {
       "nome": "Esponja Limpeza Extrema Scotch-Brite Antibac Leve 4 Pague 3 Unidades",
@@ -62,15 +62,64 @@
       "dica": ""
     },
     {
-      "nome": "Açúcar",
-      "item": "Açúcar",
-      "preco": 13.4,
-      "precoDe": 16.63,
-      "desconto": 19,
-      "motivo": "abaixo_normal",
-      "sku": "13187",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/404193/7896508200010.png.png?v=638786051148270000",
-      "dica": "Não estraga: vale levar até 3. Preço comparado com a média dos últimos dias."
+      "nome": "Arroz Arbório Paganini 500g",
+      "item": "Arroz arbóreo",
+      "sku": "243416",
+      "preco": 14.72,
+      "precoDe": 18.4,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/378959/7898152997087.jpg?v=638440343557470000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Arroz Paganini Arbóreo 1kg",
+      "item": "Arroz arbóreo",
+      "sku": "85807",
+      "preco": 28.8,
+      "precoDe": 36,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/378928/7898152992129.jpg?v=638440336307630000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Arroz Arbóreo Riso Scotti 500g",
+      "item": "Arroz arbóreo",
+      "sku": "197072",
+      "preco": 10.64,
+      "precoDe": 13.3,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/223654/Arroz-Arboreo-Riso-Scotti-500g-197072.jpg?v=636204236317170000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Achocolatado Pó 3 Corações Chocolatto 560g",
+      "item": "Achocolatado",
+      "sku": "282066",
+      "preco": 11.12,
+      "precoDe": 13.9,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/432478/7896045104147.jpg?v=639136731557500000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Achocolatado Pó 3 Corações Chocolatto Pacote 700g",
+      "item": "Achocolatado",
+      "sku": "230675",
+      "preco": 13.04,
+      "precoDe": 16.3,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/354352/7896224836098_99_6_1200_72_RGB.jpg?v=638174219779930000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
     },
     {
       "nome": "Pão de Forma Original Pullman Artesano Pacote 500g",
@@ -81,6 +130,32 @@
       "desconto": 15,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/386304/7896002302197_1.jpg?v=638519989770400000",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Achocolatado em Pó Nesquik Morango 380g",
+      "item": "Achocolatado",
+      "sku": "189093",
+      "preco": 16.66,
+      "precoDe": 19.6,
+      "desconto": 15,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/397806/7891000104101-AchocolatadoemPoNESQUIKmorango380g-1.jpg?v=638670961961500000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Peito De Frango Kg",
+      "item": "Peito de frango",
+      "sku": "lisboa:130389",
+      "loja": "Mercado Lisboa",
+      "link": "https://www.lisboasupermercado.com.br/peito-de-frango-kg-130389",
+      "preco": 12.9,
+      "precoDe": 14.9,
+      "desconto": 13,
+      "motivo": "lista",
+      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=0000000000918",
       "condicao": "",
       "dica": ""
     },
