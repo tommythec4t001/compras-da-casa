@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T04:34:05-03:00",
+  "atualizadoEm": "2026-12-16T01:44:02-03:00",
   "itens": [
     {
       "nome": "Esponja Limpeza Extrema Scotch-Brite Antibac Leve 4 Pague 3 Unidades",
@@ -62,6 +62,17 @@
       "dica": ""
     },
     {
+      "nome": "Açúcar",
+      "item": "Açúcar",
+      "preco": 13.4,
+      "precoDe": 16.63,
+      "desconto": 19,
+      "motivo": "abaixo_normal",
+      "sku": "13187",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/404193/7896508200010.png.png?v=638786051148270000",
+      "dica": "Não estraga: vale levar até 3. Preço comparado com a média dos últimos dias."
+    },
+    {
       "nome": "Pão de Forma Original Pullman Artesano Pacote 500g",
       "item": "Pão de forma",
       "sku": "225044",
@@ -70,6 +81,20 @@
       "desconto": 15,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/386304/7896002302197_1.jpg?v=638519989770400000",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Pão De Forma Original Artesano Pullman 500G",
+      "item": "Pão de forma",
+      "sku": "lisboa:462110",
+      "loja": "Mercado Lisboa",
+      "link": "https://www.lisboasupermercado.com.br/pao-de-forma-original-artesano-pullman-500g-462110",
+      "preco": 12.9,
+      "precoDe": 13.9,
+      "desconto": 7,
+      "motivo": "lista",
+      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896002302197",
       "condicao": "",
       "dica": ""
     },
