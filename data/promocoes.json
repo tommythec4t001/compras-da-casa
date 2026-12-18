@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T02:38:26-03:00",
+  "atualizadoEm": "2026-12-18T02:03:09-03:00",
   "itens": [
     {
       "nome": "Manteiga Danone Tablete Com Sal 200g",
@@ -29,24 +29,24 @@
       "nome": "Pastilha Adesiva Sanitária Harpic 2 em 1 Citrus 3un",
       "item": "Pastilha sanitária",
       "sku": "195465",
-      "preco": 9.9,
-      "precoDe": 13.2,
+      "preco": 8.48,
+      "precoDe": 11.3,
       "desconto": 25,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/319760/7891035525247--1-.jpg?v=637919268501170000",
-      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 9,90 cada)",
+      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 8,48 cada)",
       "dica": "Não estraga: vale levar até 3."
     },
     {
       "nome": "Pastilha Adesiva Sanitária Harpic Pinho Embalagem Econômica com 5 unidades",
       "item": "Pastilha sanitária",
       "sku": "262294",
-      "preco": 10.43,
-      "precoDe": 13.9,
+      "preco": 10.8,
+      "precoDe": 14.4,
       "desconto": 25,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/319120/7891035000157--1-.jpg?v=637916089872330000",
-      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 10,43 cada)",
+      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 10,80 cada)",
       "dica": "Não estraga: vale levar até 3."
     },
     {
@@ -218,6 +218,30 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
+      "nome": "Desinfetante Ypê Bak Eucalipto 2L",
+      "item": "Desinfetante",
+      "sku": "152673",
+      "preco": 12.16,
+      "precoDe": 15.2,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/416157/7896098903674_1.jpg?v=638962271261000000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Saponáceo Ypê Multiuso Cremoso Lavanda 300ml",
+      "item": "Saponáceo",
+      "sku": "247627",
+      "preco": 9.04,
+      "precoDe": 11.3,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/440571/7896098904350_1.jpg?v=639253597573900000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
       "nome": "Saponáceo Ypê Multiuso Cremoso Original 300ml",
       "item": "Saponáceo",
       "sku": "247264",
@@ -245,8 +269,8 @@
       "nome": "Pão de Forma Tradicional Pullman Pacote 480g",
       "item": "Pão de forma",
       "sku": "17246",
-      "preco": 8.37,
-      "precoDe": 9.3,
+      "preco": 7.38,
+      "precoDe": 8.2,
       "desconto": 10,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/397132/7896002360326_1.jpg?v=638666775064500000",
@@ -264,6 +288,18 @@
       "desconto": 7,
       "motivo": "lista",
       "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896002302197",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Manteiga e Margarina com Sal Extra Cremosa Leco Pote 200g",
+      "item": "Manteiga",
+      "sku": "8625",
+      "preco": 13.3,
+      "precoDe": 14,
+      "desconto": 5,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/382051/7892999862201.jpg?v=638487780963500000",
       "condicao": "",
       "dica": ""
     }

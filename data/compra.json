@@ -1,9 +1,9 @@
 {
   "id": "c2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-agora",
   "status": "aguardando",
-  "criadaEm": "2026-12-17T02:38:26-03:00",
+  "criadaEm": "2026-12-18T02:03:09-03:00",
   "minimo": 150,
-  "total": 104.26,
+  "total": 107.26,
   "frete": null,
   "economia": 5.54,
   "pediuAgora": true,
@@ -37,8 +37,8 @@
       "sku": "3355",
       "qtd": 4,
       "porPeso": true,
-      "preco": 1.8,
-      "subtotal": 7.2,
+      "preco": 2.55,
+      "subtotal": 10.2,
       "promo": false,
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/370730/4121-1.jpg?v=638319526277600000"
     },
