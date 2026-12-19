@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T02:03:09-03:00",
+  "atualizadoEm": "2026-12-19T01:55:19-03:00",
   "itens": [
     {
       "nome": "Manteiga Danone Tablete Com Sal 200g",
@@ -50,11 +50,39 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
+      "nome": "Desinfetante Antibac Flor E Frescor 10% Desconto Uau 2L",
+      "item": "Desinfetante",
+      "sku": "lisboa:581348",
+      "loja": "Mercado Lisboa",
+      "link": "https://www.lisboasupermercado.com.br/desinfetante-antibac-flor-e-frescor-10-desconto-uau-2l-581348",
+      "preco": 10,
+      "precoDe": 12.9,
+      "desconto": 22,
+      "motivo": "lista",
+      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7891242810204",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Desinfetante Antibac Lavanda E Rosas 10% Desconto Uau 2L",
+      "item": "Desinfetante",
+      "sku": "lisboa:581488",
+      "loja": "Mercado Lisboa",
+      "link": "https://www.lisboasupermercado.com.br/desinfetante-antibac-lavanda-e-rosas-10-desconto-uau-2l-581488",
+      "preco": 10,
+      "precoDe": 12.9,
+      "desconto": 22,
+      "motivo": "lista",
+      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7891242810266",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
       "nome": "Feijão Delizza Carioca 1Kg",
       "item": "Feijão carioca",
       "sku": "315902",
-      "preco": 6.96,
-      "precoDe": 8.7,
+      "preco": 10.08,
+      "precoDe": 12.6,
       "desconto": 20,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/435508/7896278102392.jpg?v=639172925133730000",
