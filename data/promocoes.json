@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T01:55:19-03:00",
+  "atualizadoEm": "2026-12-20T01:45:25-03:00",
   "itens": [
     {
       "nome": "Manteiga Danone Tablete Com Sal 200g",
@@ -81,8 +81,8 @@
       "nome": "Feijão Delizza Carioca 1Kg",
       "item": "Feijão carioca",
       "sku": "315902",
-      "preco": 10.08,
-      "precoDe": 12.6,
+      "preco": 6.56,
+      "precoDe": 8.2,
       "desconto": 20,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/435508/7896278102392.jpg?v=639172925133730000",
@@ -246,18 +246,6 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Desinfetante Ypê Bak Eucalipto 2L",
-      "item": "Desinfetante",
-      "sku": "152673",
-      "preco": 12.16,
-      "precoDe": 15.2,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/416157/7896098903674_1.jpg?v=638962271261000000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
       "nome": "Saponáceo Ypê Multiuso Cremoso Lavanda 300ml",
       "item": "Saponáceo",
       "sku": "247627",
@@ -282,6 +270,20 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
+      "nome": "Cenoura Kg",
+      "item": "Cenoura",
+      "sku": "lisboa:129739",
+      "loja": "Mercado Lisboa",
+      "link": "https://www.lisboasupermercado.com.br/cenoura-kg-129739",
+      "preco": 3.99,
+      "precoDe": 4.99,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=0000000000260",
+      "condicao": "",
+      "dica": ""
+    },
+    {
       "nome": "Achocolatado em Pó Nesquik Morango 380g",
       "item": "Achocolatado",
       "sku": "189093",
@@ -292,6 +294,20 @@
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/397806/7891000104101-AchocolatadoemPoNESQUIKmorango380g-1.jpg?v=638670961961500000",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Batata Especial Kg",
+      "item": "Batata",
+      "sku": "lisboa:129496",
+      "loja": "Mercado Lisboa",
+      "link": "https://www.lisboasupermercado.com.br/batata-especial-kg-129496",
+      "preco": 7.99,
+      "precoDe": 8.99,
+      "desconto": 11,
+      "motivo": "lista",
+      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=0000000000024",
+      "condicao": "",
+      "dica": ""
     },
     {
       "nome": "Pão de Forma Tradicional Pullman Pacote 480g",
