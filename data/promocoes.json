@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T01:45:25-03:00",
+  "atualizadoEm": "2026-12-21T02:17:13-03:00",
   "itens": [
     {
       "nome": "Manteiga Danone Tablete Com Sal 200g",
@@ -78,18 +78,6 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Feijão Delizza Carioca 1Kg",
-      "item": "Feijão carioca",
-      "sku": "315902",
-      "preco": 6.56,
-      "precoDe": 8.2,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/435508/7896278102392.jpg?v=639172925133730000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
       "nome": "Sal Marinho Fino Integral BR Spices Salt Selection 1kg",
       "item": "Sal marinho",
       "sku": "306890",
@@ -126,14 +114,14 @@
       "dica": ""
     },
     {
-      "nome": "Queijo Mussarela Muffato Foods Kollac Fatiado 500g",
+      "nome": "Queijo Mussarela Muffato Foods Batavo Fatiado 150g",
       "item": "Muçarela",
-      "sku": "269634",
-      "preco": 23.84,
-      "precoDe": 29.8,
+      "sku": "280476",
+      "preco": 7.84,
+      "precoDe": 9.8,
       "desconto": 20,
       "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/441487/100092281.jpg?v=639270593641800000",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/377053/7896278183346_1.jpg?v=638417144490300000",
       "condicao": "",
       "dica": ""
     },
@@ -206,18 +194,6 @@
       "desconto": 20,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/354352/7896224836098_99_6_1200_72_RGB.jpg?v=638174219779930000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Batata Palha Delizza Extra Fina 300g",
-      "item": "Batata palha",
-      "sku": "324482",
-      "preco": 16.48,
-      "precoDe": 20.6,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/443532/7896278104662.jpg?v=639328530648630000",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
     },
@@ -332,18 +308,6 @@
       "desconto": 7,
       "motivo": "lista",
       "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896002302197",
-      "condicao": "",
-      "dica": ""
-    },
-    {
-      "nome": "Manteiga e Margarina com Sal Extra Cremosa Leco Pote 200g",
-      "item": "Manteiga",
-      "sku": "8625",
-      "preco": 13.3,
-      "precoDe": 14,
-      "desconto": 5,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/382051/7892999862201.jpg?v=638487780963500000",
       "condicao": "",
       "dica": ""
     }
