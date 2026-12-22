@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T02:17:13-03:00",
+  "atualizadoEm": "2026-12-22T03:32:33-03:00",
   "itens": [
     {
       "nome": "Manteiga Danone Tablete Com Sal 200g",
@@ -50,34 +50,6 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Desinfetante Antibac Flor E Frescor 10% Desconto Uau 2L",
-      "item": "Desinfetante",
-      "sku": "lisboa:581348",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/desinfetante-antibac-flor-e-frescor-10-desconto-uau-2l-581348",
-      "preco": 10,
-      "precoDe": 12.9,
-      "desconto": 22,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7891242810204",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Desinfetante Antibac Lavanda E Rosas 10% Desconto Uau 2L",
-      "item": "Desinfetante",
-      "sku": "lisboa:581488",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/desinfetante-antibac-lavanda-e-rosas-10-desconto-uau-2l-581488",
-      "preco": 10,
-      "precoDe": 12.9,
-      "desconto": 22,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7891242810266",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
       "nome": "Sal Marinho Fino Integral BR Spices Salt Selection 1kg",
       "item": "Sal marinho",
       "sku": "306890",
@@ -88,6 +60,18 @@
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/396198/7898635644798_1.png?v=638660886837070000",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Queijo Mussarela Frimesa Fatiado 150g",
+      "item": "Muçarela",
+      "sku": "328989",
+      "preco": 8,
+      "precoDe": 10,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/442891/7896275983949.jpg?v=639305209155070000",
+      "condicao": "",
+      "dica": ""
     },
     {
       "nome": "Queijo Mussarela Président Fatiado 150g",
@@ -110,18 +94,6 @@
       "desconto": 20,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/300679/7891097103841.jpg?v=637723209482970000",
-      "condicao": "",
-      "dica": ""
-    },
-    {
-      "nome": "Queijo Mussarela Muffato Foods Batavo Fatiado 150g",
-      "item": "Muçarela",
-      "sku": "280476",
-      "preco": 7.84,
-      "precoDe": 9.8,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/377053/7896278183346_1.jpg?v=638417144490300000",
       "condicao": "",
       "dica": ""
     },
@@ -246,20 +218,6 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Cenoura Kg",
-      "item": "Cenoura",
-      "sku": "lisboa:129739",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/cenoura-kg-129739",
-      "preco": 3.99,
-      "precoDe": 4.99,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=0000000000260",
-      "condicao": "",
-      "dica": ""
-    },
-    {
       "nome": "Achocolatado em Pó Nesquik Morango 380g",
       "item": "Achocolatado",
       "sku": "189093",
@@ -270,20 +228,6 @@
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/397806/7891000104101-AchocolatadoemPoNESQUIKmorango380g-1.jpg?v=638670961961500000",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Batata Especial Kg",
-      "item": "Batata",
-      "sku": "lisboa:129496",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/batata-especial-kg-129496",
-      "preco": 7.99,
-      "precoDe": 8.99,
-      "desconto": 11,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=0000000000024",
-      "condicao": "",
-      "dica": ""
     },
     {
       "nome": "Pão de Forma Tradicional Pullman Pacote 480g",
