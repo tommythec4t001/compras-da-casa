@@ -1,9 +1,9 @@
 {
-  "id": "c2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-agora",
+  "id": "c2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-19-20-21-22-23-agora",
   "status": "aguardando",
-  "criadaEm": "2026-12-22T03:32:33-03:00",
+  "criadaEm": "2026-12-22T14:30:06-03:00",
   "minimo": 150,
-  "total": 121.66,
+  "total": 107.26,
   "frete": null,
   "economia": 5.54,
   "pediuAgora": true,
@@ -24,11 +24,11 @@
     15,
     16,
     17,
-    18,
     19,
     20,
     21,
-    22
+    22,
+    23
   ],
   "itens": [
     {
@@ -175,17 +175,6 @@
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/439133/7891095604753_99_1_1200_72_RGB.png?v=639204108757170000"
     },
     {
-      "item": "Óleo de soja",
-      "nome": "Óleo de Soja Cocamar 900ml",
-      "sku": "8059",
-      "qtd": 2,
-      "porPeso": false,
-      "preco": 7.2,
-      "subtotal": 14.4,
-      "promo": false,
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/361867/7897001010014.jpg?v=638260735218800000"
-    },
-    {
       "item": "Cheiro verde",
       "nome": "Cheiro Verde Mazzini Un",
       "sku": "147708",
@@ -203,11 +192,12 @@
     "Batata palha: R$ 1,09 mais barato no Mercado Lisboa.",
     "Bicarbonato de sódio: o mais próximo de 0,1 kg foi 0,08 kg.",
     "Batata: R$ 6,42 mais barato no Mercado Lisboa.",
-    "Peito de frango: R$ 5,77 mais barato no Mercado Lisboa.",
-    "Cenoura: R$ 2,21 mais barato no Mercado Lisboa."
+    "Peito de frango: R$ 6,90 mais barato no Mercado Lisboa.",
+    "Cenoura: R$ 1,11 mais barato no Mercado Lisboa.",
+    "Óleo de soja: R$ 1,22 mais barato no Mercado Lisboa."
   ],
   "foraDaCompra": [],
-  "linkCarrinho": "https://www.supermuffato.com.br/checkout/cart/add?sku=3355&qty=4&seller=1&sc=15&sku=318388&qty=1&seller=1&sc=15&sku=123120&qty=1&seller=1&sc=15&sku=201538&qty=1&seller=1&sc=15&sku=243189&qty=1&seller=1&sc=15&sku=235842&qty=1&seller=1&sc=15&sku=2406&qty=1&seller=1&sc=15&sku=90468&qty=2&seller=1&sc=15&sku=90492&qty=2&seller=1&sc=15&sku=299420&qty=1&seller=1&sc=15&sku=14479&qty=1&seller=1&sc=15&sku=33448&qty=1&seller=1&sc=15&sku=17617&qty=1&seller=1&sc=15&sku=8059&qty=2&seller=1&sc=15&sku=147708&qty=1&seller=1&sc=15",
+  "linkCarrinho": "https://www.supermuffato.com.br/checkout/cart/add?sku=3355&qty=4&seller=1&sc=15&sku=318388&qty=1&seller=1&sc=15&sku=123120&qty=1&seller=1&sc=15&sku=201538&qty=1&seller=1&sc=15&sku=243189&qty=1&seller=1&sc=15&sku=235842&qty=1&seller=1&sc=15&sku=2406&qty=1&seller=1&sc=15&sku=90468&qty=2&seller=1&sc=15&sku=90492&qty=2&seller=1&sc=15&sku=299420&qty=1&seller=1&sc=15&sku=14479&qty=1&seller=1&sc=15&sku=33448&qty=1&seller=1&sc=15&sku=17617&qty=1&seller=1&sc=15&sku=147708&qty=1&seller=1&sc=15",
   "outrasLojas": [
     {
       "loja": "Mercado Lisboa",
@@ -240,20 +230,27 @@
         },
         {
           "item": "Peito de frango",
-          "produto": "Filé De Peito De Frango Congelado Nat 1Kg",
+          "produto": "Filé Peito Frango Congelado Kg (cerca de 1 kg)",
           "qtd": 1,
           "subtotal": 19.9,
-          "link": "https://www.lisboasupermercado.com.br/file-de-peito-de-frango-congelado-nat-1kg-446386"
+          "link": "https://www.lisboasupermercado.com.br/file-peito-frango-congelado-kg-493783"
         },
         {
           "item": "Cenoura",
           "produto": "Cenoura Kg (cerca de 1 kg)",
           "qtd": 1,
-          "subtotal": 4.99,
+          "subtotal": 3.99,
           "link": "https://www.lisboasupermercado.com.br/cenoura-kg-129739"
+        },
+        {
+          "item": "Óleo de soja",
+          "produto": "Oleo De Soja Tipo 1 Leve 900Ml",
+          "qtd": 2,
+          "subtotal": 13.98,
+          "link": "https://www.lisboasupermercado.com.br/oleo-de-soja-tipo-1-leve-900ml-295671"
         }
       ],
-      "total": 54.54
+      "total": 67.52
     }
   ]
 }
