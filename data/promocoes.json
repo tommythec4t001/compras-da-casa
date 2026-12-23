@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T03:32:33-03:00",
+  "atualizadoEm": "2026-12-23T02:48:23-03:00",
   "itens": [
     {
       "nome": "Manteiga Danone Tablete Com Sal 200g",
@@ -218,6 +218,20 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
+      "nome": "Cenoura Kg",
+      "item": "Cenoura",
+      "sku": "lisboa:129739",
+      "loja": "Mercado Lisboa",
+      "link": "https://www.lisboasupermercado.com.br/cenoura-kg-129739",
+      "preco": 3.99,
+      "precoDe": 4.99,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=0000000000260",
+      "condicao": "",
+      "dica": ""
+    },
+    {
       "nome": "Achocolatado em Pó Nesquik Morango 380g",
       "item": "Achocolatado",
       "sku": "189093",
@@ -228,6 +242,20 @@
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/397806/7891000104101-AchocolatadoemPoNESQUIKmorango380g-1.jpg?v=638670961961500000",
       "condicao": "",
       "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Batata Especial Kg",
+      "item": "Batata",
+      "sku": "lisboa:129496",
+      "loja": "Mercado Lisboa",
+      "link": "https://www.lisboasupermercado.com.br/batata-especial-kg-129496",
+      "preco": 7.99,
+      "precoDe": 8.99,
+      "desconto": 11,
+      "motivo": "lista",
+      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=0000000000024",
+      "condicao": "",
+      "dica": ""
     },
     {
       "nome": "Pão de Forma Tradicional Pullman Pacote 480g",
