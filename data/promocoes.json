@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T02:48:23-03:00",
+  "atualizadoEm": "2026-12-24T02:52:41-03:00",
   "itens": [
     {
       "nome": "Manteiga Danone Tablete Com Sal 200g",
@@ -26,6 +26,18 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
+      "nome": "Achocolatado em Pó Toddy  Original 700g  Embalagem + Econômica",
+      "item": "Achocolatado",
+      "sku": "179086",
+      "preco": 10.8,
+      "precoDe": 14.4,
+      "desconto": 25,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/440906/7894321220529_1.jpg?v=639259432903900000",
+      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 10,80 cada)",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
       "nome": "Pastilha Adesiva Sanitária Harpic 2 em 1 Citrus 3un",
       "item": "Pastilha sanitária",
       "sku": "195465",
@@ -47,6 +59,18 @@
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/319120/7891035000157--1-.jpg?v=637916089872330000",
       "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 10,80 cada)",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
+      "nome": "Feijão Delizza Carioca 1Kg",
+      "item": "Feijão carioca",
+      "sku": "315902",
+      "preco": 6.96,
+      "precoDe": 8.7,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/435508/7896278102392.jpg?v=639172925133730000",
+      "condicao": "",
       "dica": "Não estraga: vale levar até 3."
     },
     {
@@ -170,6 +194,18 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
+      "nome": "Batata Palha Delizza Extra Fina 300g",
+      "item": "Batata palha",
+      "sku": "324482",
+      "preco": 16.48,
+      "precoDe": 20.6,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/443532/7896278104662.jpg?v=639328530648630000",
+      "condicao": "",
+      "dica": "Não estraga: vale levar até 3."
+    },
+    {
       "nome": "Lustra-Móveis Ypê Lavanda 200ml",
       "item": "Lustra-móveis",
       "sku": "123120",
@@ -218,51 +254,11 @@
       "dica": "Não estraga: vale levar até 3."
     },
     {
-      "nome": "Cenoura Kg",
-      "item": "Cenoura",
-      "sku": "lisboa:129739",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/cenoura-kg-129739",
-      "preco": 3.99,
-      "precoDe": 4.99,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=0000000000260",
-      "condicao": "",
-      "dica": ""
-    },
-    {
-      "nome": "Achocolatado em Pó Nesquik Morango 380g",
-      "item": "Achocolatado",
-      "sku": "189093",
-      "preco": 16.66,
-      "precoDe": 19.6,
-      "desconto": 15,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/397806/7891000104101-AchocolatadoemPoNESQUIKmorango380g-1.jpg?v=638670961961500000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
-    },
-    {
-      "nome": "Batata Especial Kg",
-      "item": "Batata",
-      "sku": "lisboa:129496",
-      "loja": "Mercado Lisboa",
-      "link": "https://www.lisboasupermercado.com.br/batata-especial-kg-129496",
-      "preco": 7.99,
-      "precoDe": 8.99,
-      "desconto": 11,
-      "motivo": "lista",
-      "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=0000000000024",
-      "condicao": "",
-      "dica": ""
-    },
-    {
       "nome": "Pão de Forma Tradicional Pullman Pacote 480g",
       "item": "Pão de forma",
       "sku": "17246",
-      "preco": 7.38,
-      "precoDe": 8.2,
+      "preco": 8.37,
+      "precoDe": 9.3,
       "desconto": 10,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/397132/7896002360326_1.jpg?v=638666775064500000",
