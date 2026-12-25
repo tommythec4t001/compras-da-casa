@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T02:52:41-03:00",
+  "atualizadoEm": "2026-12-25T02:44:02-03:00",
   "itens": [
     {
       "nome": "Manteiga Danone Tablete Com Sal 200g",
@@ -98,18 +98,6 @@
       "dica": ""
     },
     {
-      "nome": "Queijo Mussarela Président Fatiado 150g",
-      "item": "Muçarela",
-      "sku": "211541",
-      "preco": 6.56,
-      "precoDe": 8.2,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/317852/7898955617526_.jpg?v=637913476632070000",
-      "condicao": "",
-      "dica": ""
-    },
-    {
       "nome": "Queijo Mussarela Président Fatiado 300g",
       "item": "Muçarela",
       "sku": "273914",
@@ -118,6 +106,18 @@
       "desconto": 20,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/300679/7891097103841.jpg?v=637723209482970000",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Queijo Mussarela Président Fatiado 150g",
+      "item": "Muçarela",
+      "sku": "211541",
+      "preco": 6.56,
+      "precoDe": 8.2,
+      "desconto": 20,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/317852/7898955617526_.jpg?v=637913476632070000",
       "condicao": "",
       "dica": ""
     },
@@ -276,6 +276,18 @@
       "desconto": 7,
       "motivo": "lista",
       "imagem": "https://www.lisboasupermercado.com.br/product_picture.php?p=7896002302197",
+      "condicao": "",
+      "dica": ""
+    },
+    {
+      "nome": "Manteiga e Margarina com Sal Extra Cremosa Leco Pote 200g",
+      "item": "Manteiga",
+      "sku": "8625",
+      "preco": 13.3,
+      "precoDe": 14,
+      "desconto": 5,
+      "motivo": "lista",
+      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/382051/7892999862201.jpg?v=638487780963500000",
       "condicao": "",
       "dica": ""
     }
