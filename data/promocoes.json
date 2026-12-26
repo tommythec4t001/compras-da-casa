@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T02:44:02-03:00",
+  "atualizadoEm": "2026-12-26T02:38:51-03:00",
   "itens": [
     {
       "nome": "Manteiga Danone Tablete Com Sal 200g",
@@ -29,12 +29,12 @@
       "nome": "Achocolatado em Pó Toddy  Original 700g  Embalagem + Econômica",
       "item": "Achocolatado",
       "sku": "179086",
-      "preco": 10.8,
-      "precoDe": 14.4,
+      "preco": 12.38,
+      "precoDe": 16.5,
       "desconto": 25,
       "motivo": "lista",
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/440906/7894321220529_1.jpg?v=639259432903900000",
-      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 10,80 cada)",
+      "condicao": "Leve 2: 1 sai com 50% de desconto (média de R$ 12,38 cada)",
       "dica": "Não estraga: vale levar até 3."
     },
     {
@@ -120,18 +120,6 @@
       "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/317852/7898955617526_.jpg?v=637913476632070000",
       "condicao": "",
       "dica": ""
-    },
-    {
-      "nome": "Água Sanitária Ypê 5 Litros",
-      "item": "Água sanitária",
-      "sku": "201538",
-      "preco": 13.12,
-      "precoDe": 16.4,
-      "desconto": 20,
-      "motivo": "lista",
-      "imagem": "https://muffatosupermercados.vteximg.com.br/arquivos/ids/416637/7896098904664_1.jpg?v=638962271786100000",
-      "condicao": "",
-      "dica": "Não estraga: vale levar até 3."
     },
     {
       "nome": "Arroz Arbório Paganini 500g",
